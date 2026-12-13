@@ -1,7 +1,7 @@
 # Plano: Inglês Fácil para Dev
 
 > Plataforma web local, divertida e animada, para um engenheiro de software treinar inglês **60 minutos por dia, todos os dias**, cobrindo leitura, escrita, escuta e fala.
-> Status: **proposta para revisão**. Nada foi implementado ainda.
+> Status: **v0.1 (MVP) implementado**. Veja o README para rodar.
 
 ---
 
@@ -177,7 +177,7 @@ Tudo roda **localmente no navegador**, sem servidor obrigatório.
 ingles-facil/
 ├─ content/                 # currículo como código
 │  ├─ schema.ts             # schemas Zod
-│  └─ m01/w01/day1.json ... # lições
+│  └─ m01/w01.json ...      # lições (um arquivo por semana)
 ├─ src/
 │  ├─ app/                  # rotas e layout
 │  ├─ features/

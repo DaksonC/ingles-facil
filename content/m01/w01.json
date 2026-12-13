@@ -1,0 +1,460 @@
+[
+  {
+    "id": "m01-w01-d1",
+    "month": 1,
+    "week": 1,
+    "day": 1,
+    "theme": "Me apresentar como dev",
+    "title": "Hello, World! I'm a developer",
+    "pattern": {
+      "name": "I am / You are",
+      "explanation": "Use \"I am\" (curto: \"I'm\") para dizer quem você é e \"You are\" (\"You're\") para falar da outra pessoa. Em inglês o sujeito é obrigatório: nunca diga só \"am developer\".",
+      "examples": ["I'm a software engineer.", "You're a designer.", "I'm from Brazil."]
+    },
+    "chunks": [
+      { "en": "Hi, I'm Cruz.", "pt": "Oi, eu sou o Cruz." },
+      { "en": "I'm a software engineer.", "pt": "Eu sou engenheiro de software." },
+      { "en": "I'm from Brazil.", "pt": "Eu sou do Brasil." },
+      { "en": "Nice to meet you.", "pt": "Prazer em te conhecer." },
+      { "en": "You're the new developer, right?", "pt": "Você é o novo desenvolvedor, certo?" },
+      { "en": "I'm happy to be here.", "pt": "Estou feliz de estar aqui." }
+    ],
+    "reading": {
+      "title": "Welcome to the team!",
+      "text": "Hi everyone! My name is Ana. I'm a software engineer and I'm from Portugal. I'm new here. I'm on the payments team. I'm happy to be part of this company. You're all very nice. Welcome message from Ana: nice to meet you all!",
+      "glossary": {
+        "everyone": "todo mundo",
+        "name": "nome",
+        "new": "nova / novo",
+        "team": "time / equipe",
+        "happy": "feliz",
+        "part": "parte",
+        "company": "empresa",
+        "nice": "legal / gentil",
+        "welcome": "boas-vindas",
+        "all": "todos"
+      },
+      "questions": [
+        { "q": "What is Ana's job?", "options": ["Designer", "Software engineer", "Manager"], "answer": 1 },
+        { "q": "Where is Ana from?", "options": ["Brazil", "Spain", "Portugal"], "answer": 2 },
+        { "q": "Which team is Ana on?", "options": ["Payments", "Mobile", "Data"], "answer": 0 }
+      ]
+    },
+    "listening": {
+      "dictation": ["I'm a software engineer.", "I'm from Brazil.", "Nice to meet you.", "You're on my team."]
+    },
+    "builder": [
+      { "pt": "Eu sou engenheiro de software.", "en": "I'm a software engineer." },
+      { "pt": "Eu sou do Brasil.", "en": "I'm from Brazil." },
+      { "pt": "Você é o novo desenvolvedor.", "en": "You're the new developer." },
+      { "pt": "Eu sou novo aqui.", "en": "I'm new here." },
+      { "pt": "Prazer em te conhecer.", "en": "Nice to meet you." }
+    ],
+    "writing": {
+      "prompt": "Introduce yourself in 3 sentences.",
+      "promptPt": "Apresente-se em 3 frases: nome, profissão e de onde você é.",
+      "mustUse": ["I'm"],
+      "minWords": 10,
+      "example": "Hi, I'm Cruz. I'm a software engineer. I'm from Brazil."
+    },
+    "speaking": {
+      "shadowing": ["Hi, I'm Cruz.", "I'm a software engineer.", "Nice to meet you."],
+      "roleplay": [
+        { "question": "Hi! What's your name?", "sample": "Hi, I'm Cruz. Nice to meet you." },
+        { "question": "What do you do?", "sample": "I'm a software engineer." },
+        { "question": "Where are you from?", "sample": "I'm from Brazil." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d2",
+    "month": 1,
+    "week": 1,
+    "day": 2,
+    "theme": "Me apresentar como dev",
+    "title": "Meet the team",
+    "pattern": {
+      "name": "He is / She is / It is",
+      "explanation": "Para falar de outra pessoa ou de uma coisa, use \"he is\" (ele), \"she is\" (ela) e \"it is\" (coisa). Formas curtas: he's, she's, it's.",
+      "examples": ["She's a backend developer.", "He's our tech lead.", "It's a big project."]
+    },
+    "chunks": [
+      { "en": "This is Maria.", "pt": "Esta é a Maria." },
+      { "en": "She's a backend developer.", "pt": "Ela é desenvolvedora backend." },
+      { "en": "He's our tech lead.", "pt": "Ele é o nosso tech lead." },
+      { "en": "It's a big project.", "pt": "É um projeto grande." },
+      { "en": "He's very good at testing.", "pt": "Ele é muito bom em testes." },
+      { "en": "She's in a meeting right now.", "pt": "Ela está em uma reunião agora." }
+    ],
+    "reading": {
+      "title": "Our team page",
+      "text": "This is our team. Maria is a backend developer. She's from Mexico and she's very good at databases. John is our tech lead. He's from Canada. He's always calm. Our product is an app for doctors. It's a big project, but it's fun.",
+      "glossary": {
+        "our": "nosso / nossa",
+        "good at": "bom em",
+        "databases": "bancos de dados",
+        "always": "sempre",
+        "calm": "calmo",
+        "product": "produto",
+        "doctors": "médicos",
+        "big": "grande",
+        "but": "mas",
+        "fun": "divertido"
+      },
+      "questions": [
+        { "q": "Who is the tech lead?", "options": ["Maria", "John", "Ana"], "answer": 1 },
+        { "q": "What is Maria good at?", "options": ["Databases", "Design", "Testing"], "answer": 0 },
+        { "q": "What is the product?", "options": ["A game", "An app for doctors", "A website for schools"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["She's a backend developer.", "He's our tech lead.", "It's a big project.", "She's in a meeting."]
+    },
+    "builder": [
+      { "pt": "Ela é desenvolvedora backend.", "en": "She's a backend developer." },
+      { "pt": "Ele é o nosso tech lead.", "en": "He's our tech lead." },
+      { "pt": "É um projeto grande.", "en": "It's a big project." },
+      { "pt": "Ela está em uma reunião.", "en": "She's in a meeting." },
+      { "pt": "Ele é muito bom em testes.", "en": "He's very good at testing." }
+    ],
+    "writing": {
+      "prompt": "Describe two people on your team.",
+      "promptPt": "Descreva duas pessoas do seu time: o nome e o que cada uma faz.",
+      "mustUse": ["He's", "She's"],
+      "minWords": 12,
+      "example": "This is Paula. She's a frontend developer. This is Rafael. He's our tech lead."
+    },
+    "speaking": {
+      "shadowing": ["She's a backend developer.", "He's our tech lead.", "It's a big project, but it's fun."],
+      "roleplay": [
+        { "question": "Who is your tech lead?", "sample": "Rafael is our tech lead. He's very calm." },
+        { "question": "Tell me about a person on your team.", "sample": "Paula is a frontend developer. She's very good at CSS." },
+        { "question": "Is your project big?", "sample": "Yes, it's a big project." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d3",
+    "month": 1,
+    "week": 1,
+    "day": 3,
+    "theme": "Me apresentar como dev",
+    "title": "We are a remote team",
+    "pattern": {
+      "name": "We are / They are + negativa",
+      "explanation": "\"We are\" (nós) e \"they are\" (eles). Para negar, coloque \"not\" depois do verbo: \"I'm not\", \"isn't\" (is not), \"aren't\" (are not).",
+      "examples": ["We're a remote team.", "They aren't in the office.", "It isn't a bug."]
+    },
+    "chunks": [
+      { "en": "We're a remote team.", "pt": "Nós somos um time remoto." },
+      { "en": "They're in a different time zone.", "pt": "Eles estão em outro fuso horário." },
+      { "en": "I'm not in the office today.", "pt": "Não estou no escritório hoje." },
+      { "en": "It isn't a bug, it's a feature.", "pt": "Não é um bug, é uma feature." },
+      { "en": "They aren't online yet.", "pt": "Eles ainda não estão online." },
+      { "en": "The tests aren't green.", "pt": "Os testes não estão verdes." }
+    ],
+    "reading": {
+      "title": "A remote team",
+      "text": "We're a remote team of six people. We aren't in the same city. Two developers are in Brazil and they're in the same time zone. The designers are in Germany, so they aren't online in the afternoon. It isn't always easy, but we're a happy team.",
+      "glossary": {
+        "remote": "remoto",
+        "people": "pessoas",
+        "same": "mesmo / mesma",
+        "city": "cidade",
+        "time zone": "fuso horário",
+        "so": "então / por isso",
+        "afternoon": "tarde",
+        "easy": "fácil",
+        "always": "sempre"
+      },
+      "questions": [
+        { "q": "How many people are on the team?", "options": ["Four", "Six", "Ten"], "answer": 1 },
+        { "q": "Where are the designers?", "options": ["Brazil", "Germany", "Mexico"], "answer": 1 },
+        { "q": "Are they all in the same city?", "options": ["Yes, they are.", "No, they aren't."], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["We're a remote team.", "They aren't online yet.", "It isn't a bug.", "I'm not in the office today."]
+    },
+    "builder": [
+      { "pt": "Nós somos um time remoto.", "en": "We're a remote team." },
+      { "pt": "Eles não estão online.", "en": "They aren't online." },
+      { "pt": "Não é um bug.", "en": "It isn't a bug." },
+      { "pt": "Eu não estou no escritório.", "en": "I'm not in the office." },
+      { "pt": "Os testes não estão verdes.", "en": "The tests aren't green." }
+    ],
+    "writing": {
+      "prompt": "Describe your team. Use at least one negative sentence.",
+      "promptPt": "Descreva o seu time. Use pelo menos uma frase negativa (isn't / aren't / I'm not).",
+      "mustUse": ["We're"],
+      "minWords": 12,
+      "example": "We're a team of five people. We aren't in the same city. Our tech lead is in São Paulo."
+    },
+    "speaking": {
+      "shadowing": ["We're a remote team.", "They're in a different time zone.", "It isn't a bug, it's a feature."],
+      "roleplay": [
+        { "question": "Is your team remote?", "sample": "Yes, we're a remote team." },
+        { "question": "Are you in the office today?", "sample": "No, I'm not. I'm at home today." },
+        { "question": "Are the tests green?", "sample": "No, they aren't. One test is red." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d4",
+    "month": 1,
+    "week": 1,
+    "day": 4,
+    "theme": "Me apresentar como dev",
+    "title": "Are you a developer?",
+    "pattern": {
+      "name": "Perguntas com to be",
+      "explanation": "Para perguntar, inverta: o verbo vem antes do sujeito. \"You are\" vira \"Are you...?\". Com palavras de pergunta: What / Where / Who + is/are.",
+      "examples": ["Are you a developer?", "Is the build green?", "Where are you from?"]
+    },
+    "chunks": [
+      { "en": "Are you a developer?", "pt": "Você é desenvolvedor?" },
+      { "en": "Is the build green?", "pt": "O build está verde?" },
+      { "en": "Where are you from?", "pt": "De onde você é?" },
+      { "en": "What's your role?", "pt": "Qual é o seu papel/cargo?" },
+      { "en": "Who is the owner of this service?", "pt": "Quem é o dono deste serviço?" },
+      { "en": "Are you free now?", "pt": "Você está livre agora?" }
+    ],
+    "reading": {
+      "title": "Slack chat",
+      "text": "Leo: Hi! Are you the new developer? Cruz: Yes, I am. I'm Cruz. Leo: Welcome! What's your role? Cruz: I'm a backend engineer. Leo: Cool. Are you free now? Cruz: Yes, I am. Leo: Great. Is the build green? Cruz: No, it isn't. One test is broken.",
+      "glossary": {
+        "role": "papel / cargo",
+        "cool": "legal",
+        "free": "livre / disponível",
+        "great": "ótimo",
+        "build": "build (compilação)",
+        "broken": "quebrado",
+        "one": "um"
+      },
+      "questions": [
+        { "q": "What is Cruz's role?", "options": ["Frontend engineer", "Backend engineer", "QA"], "answer": 1 },
+        { "q": "Is Cruz free?", "options": ["Yes, he is.", "No, he isn't."], "answer": 0 },
+        { "q": "Is the build green?", "options": ["Yes, it is.", "No, it isn't."], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["Are you a developer?", "Is the build green?", "What's your role?", "Where are you from?"]
+    },
+    "builder": [
+      { "pt": "Você é desenvolvedor?", "en": "Are you a developer?" },
+      { "pt": "O build está verde?", "en": "Is the build green?" },
+      { "pt": "Qual é o seu cargo?", "en": "What's your role?" },
+      { "pt": "Você está livre agora?", "en": "Are you free now?" },
+      { "pt": "Quem é o dono deste serviço?", "en": "Who is the owner of this service?" }
+    ],
+    "writing": {
+      "prompt": "Write 3 questions for a new colleague.",
+      "promptPt": "Escreva 3 perguntas para um colega novo (use Are / Is / What / Where).",
+      "mustUse": ["?"],
+      "minWords": 9,
+      "example": "Where are you from? What's your role? Are you on the mobile team?"
+    },
+    "speaking": {
+      "shadowing": ["Are you the new developer?", "What's your role?", "Is the build green?"],
+      "roleplay": [
+        { "question": "Are you a developer?", "sample": "Yes, I am. I'm a software engineer." },
+        { "question": "What's your role on the team?", "sample": "I'm a backend engineer." },
+        { "question": "Are you free now?", "sample": "Yes, I am. Let's talk." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d5",
+    "month": 1,
+    "week": 1,
+    "day": 5,
+    "theme": "Me apresentar como dev",
+    "title": "I work with TypeScript",
+    "pattern": {
+      "name": "I work as / at / with / on",
+      "explanation": "\"work as\" = trabalhar como (cargo). \"work at\" = trabalhar em (empresa). \"work with\" = trabalhar com (tecnologia ou pessoas). \"work on\" = trabalhar em (projeto).",
+      "examples": ["I work as a developer.", "I work at a bank.", "I work with TypeScript.", "I work on the mobile app."]
+    },
+    "chunks": [
+      { "en": "I work as a backend developer.", "pt": "Eu trabalho como desenvolvedor backend." },
+      { "en": "I work at a fintech.", "pt": "Eu trabalho numa fintech." },
+      { "en": "I work with TypeScript and Node.", "pt": "Eu trabalho com TypeScript e Node." },
+      { "en": "I work on the checkout service.", "pt": "Eu trabalho no serviço de checkout." },
+      { "en": "I work with a great team.", "pt": "Eu trabalho com um time ótimo." },
+      { "en": "I'm a full-stack developer.", "pt": "Eu sou desenvolvedor full-stack." }
+    ],
+    "reading": {
+      "title": "My LinkedIn summary",
+      "text": "I work as a software engineer at a small startup in Recife. I work with React, TypeScript and PostgreSQL. Right now I work on a new feature for our mobile app. I work with a great team of five developers. I'm always happy to learn new things.",
+      "glossary": {
+        "small": "pequena",
+        "startup": "startup",
+        "right now": "agora / neste momento",
+        "feature": "funcionalidade",
+        "learn": "aprender",
+        "things": "coisas",
+        "new": "novo / novas"
+      },
+      "questions": [
+        { "q": "Where does the person work?", "options": ["At a bank", "At a startup", "At a school"], "answer": 1 },
+        { "q": "Which database does the person use?", "options": ["MySQL", "MongoDB", "PostgreSQL"], "answer": 2 },
+        { "q": "How many developers are on the team?", "options": ["Three", "Five", "Seven"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["I work as a backend developer.", "I work with TypeScript.", "I work at a fintech.", "I work on the mobile app."]
+    },
+    "builder": [
+      { "pt": "Eu trabalho como desenvolvedor backend.", "en": "I work as a backend developer." },
+      { "pt": "Eu trabalho numa fintech.", "en": "I work at a fintech." },
+      { "pt": "Eu trabalho com TypeScript e Node.", "en": "I work with TypeScript and Node." },
+      { "pt": "Eu trabalho no aplicativo mobile.", "en": "I work on the mobile app." },
+      { "pt": "Eu trabalho com um time ótimo.", "en": "I work with a great team." }
+    ],
+    "writing": {
+      "prompt": "Write your own short profile summary.",
+      "promptPt": "Escreva o seu resumo profissional curto: cargo, empresa, tecnologias e projeto.",
+      "mustUse": ["I work as", "I work with"],
+      "minWords": 15,
+      "example": "I work as a software engineer at a fintech. I work with Java and Kotlin. I work on the payments API."
+    },
+    "speaking": {
+      "shadowing": ["I work as a backend developer.", "I work with TypeScript and Node.", "I work on the checkout service."],
+      "roleplay": [
+        { "question": "What do you do?", "sample": "I work as a software engineer." },
+        { "question": "What technologies do you work with?", "sample": "I work with React and TypeScript." },
+        { "question": "What are you working on?", "sample": "I work on the mobile app." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d6",
+    "month": 1,
+    "week": 1,
+    "day": 6,
+    "theme": "Me apresentar como dev",
+    "title": "This is my project",
+    "pattern": {
+      "name": "This is / my, your, our, their",
+      "explanation": "\"This is\" apresenta algo perto (\"isto é\", \"este é\"). Possessivos: my (meu), your (seu), his (dele), her (dela), our (nosso), their (deles). Eles vêm antes do substantivo e não mudam no plural.",
+      "examples": ["This is my side project.", "Our API is fast.", "Their code is clean."]
+    },
+    "chunks": [
+      { "en": "This is my side project.", "pt": "Este é o meu projeto pessoal." },
+      { "en": "Our API is very fast.", "pt": "A nossa API é muito rápida." },
+      { "en": "Their code is clean.", "pt": "O código deles é limpo." },
+      { "en": "Is this your branch?", "pt": "Esta é a sua branch?" },
+      { "en": "Her pull request is ready.", "pt": "O pull request dela está pronto." },
+      { "en": "This is our main repository.", "pt": "Este é o nosso repositório principal." }
+    ],
+    "reading": {
+      "title": "README.md",
+      "text": "This is Ingles Facil, my side project. It's a web app for developers. Its goal is simple: one hour of English every day. The code is open source. Our tests are in the tests folder. Your feedback is very welcome!",
+      "glossary": {
+        "side project": "projeto pessoal",
+        "goal": "objetivo",
+        "simple": "simples",
+        "hour": "hora",
+        "every day": "todos os dias",
+        "open source": "código aberto",
+        "folder": "pasta",
+        "feedback": "opinião / retorno",
+        "its": "seu / sua (de uma coisa)"
+      },
+      "questions": [
+        { "q": "What is Ingles Facil?", "options": ["A mobile game", "A web app for developers", "A book"], "answer": 1 },
+        { "q": "What is the goal?", "options": ["One hour of English every day", "One hour of code every day", "One test every day"], "answer": 0 },
+        { "q": "Where are the tests?", "options": ["In the docs folder", "In the tests folder", "In the README"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["This is my side project.", "Our API is very fast.", "Is this your branch?", "Her pull request is ready."]
+    },
+    "builder": [
+      { "pt": "Este é o meu projeto pessoal.", "en": "This is my side project." },
+      { "pt": "A nossa API é muito rápida.", "en": "Our API is very fast." },
+      { "pt": "Esta é a sua branch?", "en": "Is this your branch?" },
+      { "pt": "O código deles é limpo.", "en": "Their code is clean." },
+      { "pt": "O pull request dela está pronto.", "en": "Her pull request is ready." }
+    ],
+    "writing": {
+      "prompt": "Write a short README for a project of yours.",
+      "promptPt": "Escreva um README curto para um projeto seu: o que é e para quem é.",
+      "mustUse": ["This is", "my"],
+      "minWords": 15,
+      "example": "This is my task manager. It's a web app for small teams. My goal is to keep it simple and fast."
+    },
+    "speaking": {
+      "shadowing": ["This is my side project.", "Our API is very fast.", "Her pull request is ready."],
+      "roleplay": [
+        { "question": "What is this project?", "sample": "This is my side project. It's a web app." },
+        { "question": "Is this your branch?", "sample": "Yes, it's my branch." },
+        { "question": "How is your team's API?", "sample": "Our API is fast and stable." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w01-d7",
+    "month": 1,
+    "week": 1,
+    "day": 7,
+    "theme": "Me apresentar como dev",
+    "title": "Review: my full introduction",
+    "pattern": {
+      "name": "Revisão: apresentação completa",
+      "explanation": "Hoje você junta tudo da semana: I'm, he's/she's, we're, negativas, perguntas, I work as/at/with/on e possessivos, numa apresentação de 30 segundos.",
+      "examples": ["Hi, I'm Cruz. I'm a software engineer from Brazil.", "I work at a fintech and I work with TypeScript.", "We're a remote team."]
+    },
+    "chunks": [
+      { "en": "Let me introduce myself.", "pt": "Deixe-me me apresentar." },
+      { "en": "I've been a developer for five years.", "pt": "Sou desenvolvedor há cinco anos." },
+      { "en": "My main stack is TypeScript.", "pt": "A minha stack principal é TypeScript." },
+      { "en": "I'm not a native speaker.", "pt": "Não sou falante nativo." },
+      { "en": "Could you repeat that, please?", "pt": "Você poderia repetir, por favor?" },
+      { "en": "Sorry, my English isn't perfect.", "pt": "Desculpe, meu inglês não é perfeito." }
+    ],
+    "reading": {
+      "title": "Intro at the all-hands meeting",
+      "text": "Hi everyone, this is my first all-hands, so let me introduce myself. I'm Cruz and I'm a software engineer from Brazil. I work on the payments team. My main stack is TypeScript and Node. I'm not a native speaker, so sorry, my English isn't perfect. Our team is remote and we're very happy to work with you all.",
+      "glossary": {
+        "introduce": "apresentar",
+        "myself": "eu mesmo / me",
+        "main": "principal",
+        "native speaker": "falante nativo",
+        "perfect": "perfeito",
+        "all-hands": "reunião geral da empresa",
+        "so": "então / por isso"
+      },
+      "questions": [
+        { "q": "Which team is Cruz on?", "options": ["Payments", "Mobile", "Infra"], "answer": 0 },
+        { "q": "What is his main stack?", "options": ["Java and Spring", "TypeScript and Node", "Python and Django"], "answer": 1 },
+        { "q": "Is Cruz a native speaker?", "options": ["Yes, he is.", "No, he isn't."], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["Let me introduce myself.", "My main stack is TypeScript.", "Could you repeat that, please?", "I'm not a native speaker."]
+    },
+    "builder": [
+      { "pt": "Deixe-me me apresentar.", "en": "Let me introduce myself." },
+      { "pt": "A minha stack principal é TypeScript.", "en": "My main stack is TypeScript." },
+      { "pt": "Você poderia repetir, por favor?", "en": "Could you repeat that, please?" },
+      { "pt": "Eu não sou falante nativo.", "en": "I'm not a native speaker." },
+      { "pt": "Nós somos um time remoto.", "en": "We're a remote team." }
+    ],
+    "writing": {
+      "prompt": "Write your full self-introduction for a team meeting (5 sentences).",
+      "promptPt": "Escreva a sua apresentação completa para uma reunião do time (5 frases).",
+      "mustUse": ["I'm", "I work"],
+      "minWords": 25,
+      "example": "Hi everyone, let me introduce myself. I'm Cruz and I'm a software engineer from Brazil. I work at a fintech. I work with TypeScript and Node. Nice to meet you all!"
+    },
+    "speaking": {
+      "shadowing": ["Hi everyone, let me introduce myself.", "I'm a software engineer from Brazil.", "Could you repeat that, please?"],
+      "roleplay": [
+        { "question": "Can you introduce yourself?", "sample": "Sure. I'm Cruz, a software engineer from Brazil. I work with TypeScript." },
+        { "question": "Where do you work?", "sample": "I work at a fintech, on the payments team." },
+        { "question": "Is your team remote?", "sample": "Yes, we're a remote team." }
+      ]
+    }
+  }
+]
