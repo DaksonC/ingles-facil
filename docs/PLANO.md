@@ -167,7 +167,7 @@ Tudo roda **localmente no navegador**, sem servidor obrigatório.
 | Testes | **Vitest** + **Playwright** | Unidade (FSRS, nota de pronúncia) e fluxo da sessão |
 | Offline | **PWA** (`vite-plugin-pwa`) | Instala como app e funciona sem internet |
 
-**IA opcional (a decidir):** uma camada "AI Coach" atrás de uma interface, desligada por padrão:
+**IA opcional — decidido: offline primeiro, IA depois.** O MVP é 100% grátis e local; o AI Coach entra como opcional na v0.5. A camada fica atrás de uma interface, desligada por padrão:
 - **Opção offline**: Whisper rodando no navegador (`transformers.js`) para transcrição mais precisa; sem custo, mais pesado.
 - **Opção API paga** (ex.: Claude): corrigir a escrita explicando o erro em PT, conversar no role-play e gerar exercícios extras. Custo estimado baixo para uso pessoal (alguns dólares por mês), com a chave guardada só no `.env` local.
 
@@ -268,7 +268,7 @@ O conteúdo sempre anda **pelo menos 2 semanas à frente** de onde você está e
 ## 9. Perguntas em aberto
 
 1. **Stack**: React + TypeScript está bom, ou prefere outra (Vue, Svelte, Angular)?
-2. **IA**: só grátis/offline, ou aceita uma API paga (ex.: Claude) para corrigir escrita e conversar?
+2. ~~**IA**~~ — decidido: offline primeiro; AI Coach opcional com API na v0.5.
 3. **Navegador e sistema**: você usa Chrome ou Edge? (O reconhecimento de fala depende disso.)
 4. **Seu contexto dev**: qual sua área e stack (front, back, mobile, dados...)? E o objetivo principal: vaga internacional, trabalho remoto, reuniões, ler docs?
 5. **Nível atual**: o que você já estudou nesses 6 meses (curso, app, livro)? O que trava mais: entender, falar ou montar a frase?
