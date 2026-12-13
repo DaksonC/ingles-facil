@@ -1,0 +1,458 @@
+[
+  {
+    "id": "m01-w02-d1",
+    "month": 1,
+    "week": 2,
+    "day": 1,
+    "theme": "Minha rotina e minha stack",
+    "title": "I write tests every day",
+    "pattern": {
+      "name": "Present simple (I / you / we / they)",
+      "explanation": "Para hábitos, rotina e fatos, use o verbo na forma básica: I write, we deploy, they use. Não precisa de \"am/is/are\" junto: diga \"I work\", nunca \"I am work\".",
+      "examples": ["I write tests every day.", "We deploy on Fridays.", "They use Docker."]
+    },
+    "chunks": [
+      { "en": "I write tests every day.", "pt": "Eu escrevo testes todos os dias." },
+      { "en": "We deploy twice a week.", "pt": "Nós fazemos deploy duas vezes por semana." },
+      { "en": "They use Docker in production.", "pt": "Eles usam Docker em produção." },
+      { "en": "I review code in the morning.", "pt": "Eu reviso código de manhã." },
+      { "en": "We work in two-week sprints.", "pt": "Nós trabalhamos em sprints de duas semanas." },
+      { "en": "I fix bugs and build new features.", "pt": "Eu corrijo bugs e construo novas funcionalidades." }
+    ],
+    "reading": {
+      "title": "How we work",
+      "text": "We work in two-week sprints. Every morning we have a short daily meeting. I write code, I review pull requests and I write tests. We deploy twice a week. The QA team tests every new feature. We use GitHub, Docker and Kubernetes.",
+      "glossary": {
+        "sprints": "sprints (ciclos de trabalho)",
+        "morning": "manhã",
+        "short": "curta / curto",
+        "daily meeting": "reunião diária",
+        "review": "revisar",
+        "twice": "duas vezes",
+        "tests": "testa / testes",
+        "every": "cada / todo"
+      },
+      "questions": [
+        { "q": "How long are the sprints?", "options": ["One week", "Two weeks", "One month"], "answer": 1 },
+        { "q": "How often do they deploy?", "options": ["Every day", "Twice a week", "Once a month"], "answer": 1 },
+        { "q": "Who tests every new feature?", "options": ["The QA team", "The designers", "The manager"], "answer": 0 }
+      ]
+    },
+    "listening": {
+      "dictation": ["I write tests every day.", "We deploy twice a week.", "They use Docker in production.", "I review code in the morning."]
+    },
+    "builder": [
+      { "pt": "Eu escrevo testes todos os dias.", "en": "I write tests every day." },
+      { "pt": "Nós fazemos deploy duas vezes por semana.", "en": "We deploy twice a week." },
+      { "pt": "Eles usam Docker em produção.", "en": "They use Docker in production." },
+      { "pt": "Eu reviso código de manhã.", "en": "I review code in the morning." },
+      { "pt": "Nós trabalhamos em sprints de duas semanas.", "en": "We work in two-week sprints." }
+    ],
+    "writing": {
+      "prompt": "Describe how your team works.",
+      "promptPt": "Descreva como o seu time trabalha: reuniões, deploy, ferramentas.",
+      "mustUse": ["We"],
+      "minWords": 15,
+      "example": "We work in two-week sprints. We have a daily meeting at ten. We use GitHub and Jira. We deploy every Thursday."
+    },
+    "speaking": {
+      "shadowing": ["I write tests every day.", "We deploy twice a week.", "We work in two-week sprints."],
+      "roleplay": [
+        { "question": "How does your team work?", "sample": "We work in two-week sprints and we deploy every week." },
+        { "question": "What do you do every day?", "sample": "I write code, I review pull requests and I fix bugs." },
+        { "question": "What tools do you use?", "sample": "We use GitHub, Docker and Jira." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d2",
+    "month": 1,
+    "week": 2,
+    "day": 2,
+    "theme": "Minha rotina e minha stack",
+    "title": "She reviews the pull requests",
+    "pattern": {
+      "name": "Present simple com he / she / it (+s)",
+      "explanation": "Com he, she e it, o verbo ganha -s: she reviews, he writes, it runs. Verbos terminados em -sh, -ch, -x, -o ganham -es (fixes, pushes, does, goes). \"have\" vira \"has\".",
+      "examples": ["She reviews the pull requests.", "He fixes the bugs.", "The pipeline runs every hour."]
+    },
+    "chunks": [
+      { "en": "She reviews the pull requests.", "pt": "Ela revisa os pull requests." },
+      { "en": "He fixes the critical bugs.", "pt": "Ele corrige os bugs críticos." },
+      { "en": "The pipeline runs on every push.", "pt": "O pipeline roda a cada push." },
+      { "en": "It takes ten minutes.", "pt": "Leva dez minutos." },
+      { "en": "My manager has a meeting at two.", "pt": "Meu gerente tem uma reunião às duas." },
+      { "en": "The app sends a notification.", "pt": "O app envia uma notificação." }
+    ],
+    "reading": {
+      "title": "Who does what?",
+      "text": "Paula is our QA. She tests the app and she writes the test plans. Rafael is the tech lead. He reviews the pull requests and he fixes the critical bugs. Our CI pipeline runs on every push. It takes ten minutes. If a test fails, the bot sends a message on Slack.",
+      "glossary": {
+        "test plans": "planos de teste",
+        "critical": "críticos",
+        "pipeline": "pipeline (esteira de CI)",
+        "runs": "roda / executa",
+        "push": "push (envio de commits)",
+        "takes": "leva (tempo)",
+        "if": "se",
+        "fails": "falha",
+        "sends": "envia"
+      },
+      "questions": [
+        { "q": "What does Paula do?", "options": ["She fixes bugs.", "She tests the app.", "She designs screens."], "answer": 1 },
+        { "q": "How long does the pipeline take?", "options": ["Two minutes", "Ten minutes", "One hour"], "answer": 1 },
+        { "q": "What happens if a test fails?", "options": ["The bot sends a message.", "The app stops.", "Rafael calls Paula."], "answer": 0 }
+      ]
+    },
+    "listening": {
+      "dictation": ["She reviews the pull requests.", "He fixes the critical bugs.", "The pipeline runs on every push.", "It takes ten minutes."]
+    },
+    "builder": [
+      { "pt": "Ela revisa os pull requests.", "en": "She reviews the pull requests." },
+      { "pt": "Ele corrige os bugs críticos.", "en": "He fixes the critical bugs." },
+      { "pt": "O pipeline roda a cada push.", "en": "The pipeline runs on every push." },
+      { "pt": "Leva dez minutos.", "en": "It takes ten minutes." },
+      { "pt": "Meu gerente tem uma reunião às duas.", "en": "My manager has a meeting at two." }
+    ],
+    "writing": {
+      "prompt": "Describe what two people on your team do.",
+      "promptPt": "Descreva o que duas pessoas do seu time fazem (use he/she + verbo com -s).",
+      "mustUse": ["He", "She"],
+      "minWords": 15,
+      "example": "Ana is our designer. She creates the screens in Figma. Leo is a backend developer. He works on the APIs and he writes a lot of tests."
+    },
+    "speaking": {
+      "shadowing": ["She reviews the pull requests.", "He fixes the critical bugs.", "The pipeline runs on every push."],
+      "roleplay": [
+        { "question": "What does your tech lead do?", "sample": "He reviews the code and he helps the team." },
+        { "question": "How long does your pipeline take?", "sample": "It takes about ten minutes." },
+        { "question": "Who tests the app?", "sample": "Paula tests the app. She's our QA." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d3",
+    "month": 1,
+    "week": 2,
+    "day": 3,
+    "theme": "Minha rotina e minha stack",
+    "title": "I don't use Java",
+    "pattern": {
+      "name": "Negativa: don't / doesn't",
+      "explanation": "Para negar no present simple use \"don't\" (I, you, we, they) e \"doesn't\" (he, she, it) antes do verbo. Com doesn't o verbo perde o -s: \"she doesn't work\", nunca \"she doesn't works\".",
+      "examples": ["I don't use Java.", "It doesn't work on Safari.", "We don't deploy on Fridays."]
+    },
+    "chunks": [
+      { "en": "I don't use Java.", "pt": "Eu não uso Java." },
+      { "en": "It doesn't work on Safari.", "pt": "Não funciona no Safari." },
+      { "en": "We don't deploy on Fridays.", "pt": "Nós não fazemos deploy às sextas." },
+      { "en": "He doesn't like long meetings.", "pt": "Ele não gosta de reuniões longas." },
+      { "en": "I don't understand this error.", "pt": "Eu não entendo este erro." },
+      { "en": "The test doesn't pass locally.", "pt": "O teste não passa localmente." }
+    ],
+    "reading": {
+      "title": "Bug report",
+      "text": "The login button doesn't work on Safari. It works on Chrome and Firefox, but on Safari nothing happens. I don't see any errors in the console. The test doesn't fail in CI. We don't know the cause yet. Please don't deploy the new version before we fix it.",
+      "glossary": {
+        "button": "botão",
+        "nothing": "nada",
+        "happens": "acontece",
+        "any": "nenhum / algum",
+        "errors": "erros",
+        "cause": "causa",
+        "yet": "ainda",
+        "before": "antes",
+        "fix": "corrigir"
+      },
+      "questions": [
+        { "q": "Where doesn't the button work?", "options": ["On Chrome", "On Safari", "On Firefox"], "answer": 1 },
+        { "q": "Are there errors in the console?", "options": ["Yes, many.", "No, there aren't."], "answer": 1 },
+        { "q": "What does the team ask?", "options": ["Deploy now", "Don't deploy before the fix", "Delete the button"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["It doesn't work on Safari.", "I don't use Java.", "We don't deploy on Fridays.", "I don't understand this error."]
+    },
+    "builder": [
+      { "pt": "Não funciona no Safari.", "en": "It doesn't work on Safari." },
+      { "pt": "Eu não uso Java.", "en": "I don't use Java." },
+      { "pt": "Nós não fazemos deploy às sextas.", "en": "We don't deploy on Fridays." },
+      { "pt": "Eu não entendo este erro.", "en": "I don't understand this error." },
+      { "pt": "O teste não passa localmente.", "en": "The test doesn't pass locally." }
+    ],
+    "writing": {
+      "prompt": "Write a short bug report.",
+      "promptPt": "Escreva um bug report curto: o que não funciona, onde funciona e o que você não sabe ainda.",
+      "mustUse": ["doesn't"],
+      "minWords": 15,
+      "example": "The export button doesn't work on mobile. It works on desktop. I don't see any errors in the logs."
+    },
+    "speaking": {
+      "shadowing": ["It doesn't work on Safari.", "I don't understand this error.", "We don't deploy on Fridays."],
+      "roleplay": [
+        { "question": "Do you use Java?", "sample": "No, I don't use Java. I use TypeScript." },
+        { "question": "Does the feature work on mobile?", "sample": "No, it doesn't work on mobile yet." },
+        { "question": "Do you deploy on Fridays?", "sample": "No, we don't deploy on Fridays." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d4",
+    "month": 1,
+    "week": 2,
+    "day": 4,
+    "theme": "Minha rotina e minha stack",
+    "title": "Do you use Docker?",
+    "pattern": {
+      "name": "Perguntas: Do / Does",
+      "explanation": "Para perguntar no present simple, comece com \"Do\" (I, you, we, they) ou \"Does\" (he, she, it). O verbo fica na forma básica: \"Does it work?\". Com palavras de pergunta: What / Where / How + do/does.",
+      "examples": ["Do you use Docker?", "Does it work locally?", "What database do you use?"]
+    },
+    "chunks": [
+      { "en": "Do you use Docker?", "pt": "Você usa Docker?" },
+      { "en": "Does it work locally?", "pt": "Funciona localmente?" },
+      { "en": "What database do you use?", "pt": "Que banco de dados vocês usam?" },
+      { "en": "How do you run the tests?", "pt": "Como você roda os testes?" },
+      { "en": "Does she work remotely?", "pt": "Ela trabalha remoto?" },
+      { "en": "Where do you deploy the app?", "pt": "Onde vocês fazem deploy do app?" }
+    ],
+    "reading": {
+      "title": "Onboarding Q&A",
+      "text": "These are common onboarding questions. Q: What database do you use? A: We use PostgreSQL. Q: Do you use Docker? A: Yes, we do. Every service runs in a container. Q: How do you run the tests? A: You run npm test. Q: Does the app work offline? A: No, it doesn't. Q: Where do you deploy? A: We deploy to AWS.",
+      "glossary": {
+        "onboarding": "integração de novos funcionários",
+        "service": "serviço",
+        "container": "contêiner",
+        "run": "rodar / executar",
+        "offline": "sem internet",
+        "deploy to": "fazer deploy em"
+      },
+      "questions": [
+        { "q": "What database do they use?", "options": ["MySQL", "PostgreSQL", "MongoDB"], "answer": 1 },
+        { "q": "Does the app work offline?", "options": ["Yes, it does.", "No, it doesn't."], "answer": 1 },
+        { "q": "Where do they deploy?", "options": ["To AWS", "To Azure", "To their own servers"], "answer": 0 }
+      ]
+    },
+    "listening": {
+      "dictation": ["Do you use Docker?", "Does it work locally?", "What database do you use?", "How do you run the tests?"]
+    },
+    "builder": [
+      { "pt": "Você usa Docker?", "en": "Do you use Docker?" },
+      { "pt": "Funciona localmente?", "en": "Does it work locally?" },
+      { "pt": "Que banco de dados vocês usam?", "en": "What database do you use?" },
+      { "pt": "Como você roda os testes?", "en": "How do you run the tests?" },
+      { "pt": "Ela trabalha remoto?", "en": "Does she work remotely?" }
+    ],
+    "writing": {
+      "prompt": "Write 4 questions you ask on your first day at a new job.",
+      "promptPt": "Escreva 4 perguntas que você faria no primeiro dia num emprego novo (use Do / Does / What / How).",
+      "mustUse": ["Do", "?"],
+      "minWords": 15,
+      "example": "Do you use Docker? What database do you use? How do you run the tests? Does the team work remotely?"
+    },
+    "speaking": {
+      "shadowing": ["Do you use Docker?", "How do you run the tests?", "Does it work locally?"],
+      "roleplay": [
+        { "question": "Do you use Docker?", "sample": "Yes, I do. I use Docker every day." },
+        { "question": "What database do you use?", "sample": "We use PostgreSQL." },
+        { "question": "Does your app work offline?", "sample": "No, it doesn't." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d5",
+    "month": 1,
+    "week": 2,
+    "day": 5,
+    "theme": "Minha rotina e minha stack",
+    "title": "I usually deploy on Tuesdays",
+    "pattern": {
+      "name": "Advérbios de frequência",
+      "explanation": "always (sempre), usually (geralmente), often (frequentemente), sometimes (às vezes), rarely (raramente), never (nunca). Eles vêm antes do verbo principal (\"I usually deploy\"), mas depois do \"to be\" (\"it is always slow\").",
+      "examples": ["I usually deploy on Tuesdays.", "The build is always slow.", "We never push to main."]
+    },
+    "chunks": [
+      { "en": "I usually deploy on Tuesdays.", "pt": "Eu geralmente faço deploy às terças." },
+      { "en": "The build is always slow.", "pt": "O build está sempre lento." },
+      { "en": "We never push directly to main.", "pt": "Nós nunca fazemos push direto na main." },
+      { "en": "I sometimes work late.", "pt": "Às vezes eu trabalho até tarde." },
+      { "en": "She often pairs with juniors.", "pt": "Ela frequentemente faz pair com os juniores." },
+      { "en": "It rarely breaks in production.", "pt": "Raramente quebra em produção." }
+    ],
+    "reading": {
+      "title": "Team rules",
+      "text": "These are our team rules. We never push directly to main. We always open a pull request. Someone usually reviews it in one hour. The build is sometimes slow, so be patient. We rarely deploy on Fridays. If something breaks, we always write a short postmortem.",
+      "glossary": {
+        "rules": "regras",
+        "directly": "diretamente",
+        "open": "abrir",
+        "someone": "alguém",
+        "patient": "paciente",
+        "something": "algo / alguma coisa",
+        "breaks": "quebra",
+        "postmortem": "análise pós-incidente"
+      },
+      "questions": [
+        { "q": "Do they push directly to main?", "options": ["Always", "Sometimes", "Never"], "answer": 2 },
+        { "q": "How fast is a review usually?", "options": ["One hour", "One day", "One week"], "answer": 0 },
+        { "q": "What do they write when something breaks?", "options": ["A song", "A postmortem", "A new test plan"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["I usually deploy on Tuesdays.", "The build is always slow.", "We never push directly to main.", "It rarely breaks in production."]
+    },
+    "builder": [
+      { "pt": "Eu geralmente faço deploy às terças.", "en": "I usually deploy on Tuesdays." },
+      { "pt": "O build está sempre lento.", "en": "The build is always slow." },
+      { "pt": "Nós nunca fazemos push direto na main.", "en": "We never push directly to main." },
+      { "pt": "Às vezes eu trabalho até tarde.", "en": "I sometimes work late." },
+      { "pt": "Raramente quebra em produção.", "en": "It rarely breaks in production." }
+    ],
+    "writing": {
+      "prompt": "Write 4 rules of your team.",
+      "promptPt": "Escreva 4 regras do seu time usando always, usually, sometimes ou never.",
+      "mustUse": ["always", "never"],
+      "minWords": 15,
+      "example": "We always write tests. We never deploy on Fridays. We usually have a retro every two weeks. I sometimes pair with the new developers."
+    },
+    "speaking": {
+      "shadowing": ["I usually deploy on Tuesdays.", "We never push directly to main.", "The build is always slow."],
+      "roleplay": [
+        { "question": "When do you usually deploy?", "sample": "We usually deploy on Tuesdays." },
+        { "question": "Do you work late?", "sample": "I sometimes work late, but not often." },
+        { "question": "Do you push directly to main?", "sample": "No, we never push directly to main." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d6",
+    "month": 1,
+    "week": 2,
+    "day": 6,
+    "theme": "Minha rotina e minha stack",
+    "title": "A day in my life",
+    "pattern": {
+      "name": "Rotina com horários",
+      "explanation": "Horas: \"at nine\", \"at 2 p.m.\". Partes do dia: \"in the morning\", \"in the afternoon\", \"at night\". Sequência: first, then, after that, finally.",
+      "examples": ["I start work at nine.", "In the afternoon, I write code.", "After that, I have lunch."]
+    },
+    "chunks": [
+      { "en": "I start work at nine.", "pt": "Eu começo a trabalhar às nove." },
+      { "en": "First, I check my messages.", "pt": "Primeiro, eu vejo minhas mensagens." },
+      { "en": "Then I have the daily at ten.", "pt": "Depois eu tenho a daily às dez." },
+      { "en": "In the afternoon, I focus on coding.", "pt": "À tarde, eu foco em programar." },
+      { "en": "After that, I have lunch.", "pt": "Depois disso, eu almoço." },
+      { "en": "I finish work at six.", "pt": "Eu termino de trabalhar às seis." }
+    ],
+    "reading": {
+      "title": "A day in the life of a developer",
+      "text": "I start work at nine. First, I check my messages and my pull requests. Then I have the daily meeting at ten. After that, I write code until lunch. In the afternoon, I focus on coding and reviews. I usually finish work at six. At night, I study English for one hour.",
+      "glossary": {
+        "start": "começar",
+        "check": "verificar / checar",
+        "until": "até",
+        "lunch": "almoço",
+        "focus on": "focar em",
+        "finish": "terminar",
+        "at night": "à noite",
+        "study": "estudar"
+      },
+      "questions": [
+        { "q": "What time does the person start work?", "options": ["At eight", "At nine", "At ten"], "answer": 1 },
+        { "q": "When is the daily meeting?", "options": ["At ten", "At noon", "At six"], "answer": 0 },
+        { "q": "What does the person do at night?", "options": ["Plays games", "Studies English", "Writes code"], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["I start work at nine.", "Then I have the daily at ten.", "In the afternoon, I focus on coding.", "I finish work at six."]
+    },
+    "builder": [
+      { "pt": "Eu começo a trabalhar às nove.", "en": "I start work at nine." },
+      { "pt": "Primeiro, eu vejo minhas mensagens.", "en": "First, I check my messages." },
+      { "pt": "À tarde, eu foco em programar.", "en": "In the afternoon, I focus on coding." },
+      { "pt": "Depois disso, eu almoço.", "en": "After that, I have lunch." },
+      { "pt": "Eu termino de trabalhar às seis.", "en": "I finish work at six." }
+    ],
+    "writing": {
+      "prompt": "Describe your workday from start to finish.",
+      "promptPt": "Descreva o seu dia de trabalho do começo ao fim (use first, then, after that).",
+      "mustUse": ["First", "Then"],
+      "minWords": 25,
+      "example": "I start work at eight. First, I check my emails. Then I have the daily meeting. After that, I write code. I finish work at five and I study English at night."
+    },
+    "speaking": {
+      "shadowing": ["I start work at nine.", "First, I check my messages.", "In the afternoon, I focus on coding."],
+      "roleplay": [
+        { "question": "What time do you start work?", "sample": "I start work at nine." },
+        { "question": "What do you do first?", "sample": "First, I check my messages and pull requests." },
+        { "question": "What do you do in the afternoon?", "sample": "In the afternoon, I focus on coding." }
+      ]
+    }
+  },
+  {
+    "id": "m01-w02-d7",
+    "month": 1,
+    "week": 2,
+    "day": 7,
+    "theme": "Minha rotina e minha stack",
+    "title": "Review: my routine and my stack",
+    "pattern": {
+      "name": "Revisão: present simple completo",
+      "explanation": "Hoje você junta afirmativa (I work / she works), negativa (don't / doesn't), perguntas (Do / Does) e frequência (always, never) para descrever a sua rotina e a sua stack.",
+      "examples": ["I usually work with React.", "She doesn't use Windows.", "Do you write tests?"]
+    },
+    "chunks": [
+      { "en": "My stack is React, Node and PostgreSQL.", "pt": "A minha stack é React, Node e PostgreSQL." },
+      { "en": "I'm responsible for the API.", "pt": "Eu sou responsável pela API." },
+      { "en": "We follow code review best practices.", "pt": "Nós seguimos as boas práticas de code review." },
+      { "en": "What does a typical day look like?", "pt": "Como é um dia típico?" },
+      { "en": "It depends on the sprint.", "pt": "Depende da sprint." },
+      { "en": "I enjoy solving problems.", "pt": "Eu gosto de resolver problemas." }
+    ],
+    "reading": {
+      "title": "Interview answer",
+      "text": "My stack is React, Node and PostgreSQL. I'm responsible for the API of our mobile app. A typical day depends on the sprint, but I usually write code in the morning and I review pull requests in the afternoon. We always follow code review best practices. I don't work with infrastructure much, but I enjoy solving problems.",
+      "glossary": {
+        "responsible for": "responsável por",
+        "typical": "típico",
+        "depends on": "depende de",
+        "follow": "seguir",
+        "best practices": "boas práticas",
+        "infrastructure": "infraestrutura",
+        "much": "muito",
+        "enjoy": "gostar de / curtir",
+        "solving": "resolver"
+      },
+      "questions": [
+        { "q": "What is the person responsible for?", "options": ["The database", "The API of the mobile app", "The design"], "answer": 1 },
+        { "q": "When does the person review pull requests?", "options": ["In the morning", "In the afternoon", "At night"], "answer": 1 },
+        { "q": "Does the person work a lot with infrastructure?", "options": ["Yes, every day.", "No, not much."], "answer": 1 }
+      ]
+    },
+    "listening": {
+      "dictation": ["My stack is React, Node and PostgreSQL.", "I'm responsible for the API.", "It depends on the sprint.", "I enjoy solving problems."]
+    },
+    "builder": [
+      { "pt": "A minha stack é React, Node e PostgreSQL.", "en": "My stack is React, Node and PostgreSQL." },
+      { "pt": "Eu sou responsável pela API.", "en": "I'm responsible for the API." },
+      { "pt": "Depende da sprint.", "en": "It depends on the sprint." },
+      { "pt": "Eu gosto de resolver problemas.", "en": "I enjoy solving problems." },
+      { "pt": "Ela não usa Windows.", "en": "She doesn't use Windows." }
+    ],
+    "writing": {
+      "prompt": "Answer the interview question: \"Tell me about your work.\"",
+      "promptPt": "Responda à pergunta de entrevista \"Tell me about your work.\": stack, responsabilidade, rotina e o que você gosta.",
+      "mustUse": ["My stack", "I usually"],
+      "minWords": 30,
+      "example": "My stack is Java, Spring and MySQL. I'm responsible for the payments API. I usually write code in the morning and review pull requests in the afternoon. I don't work with mobile, but I enjoy solving hard problems."
+    },
+    "speaking": {
+      "shadowing": ["My stack is React, Node and PostgreSQL.", "It depends on the sprint.", "I enjoy solving problems."],
+      "roleplay": [
+        { "question": "Tell me about your stack.", "sample": "My stack is React, Node and PostgreSQL." },
+        { "question": "What does a typical day look like?", "sample": "It depends on the sprint, but I usually write code in the morning." },
+        { "question": "What do you enjoy about your job?", "sample": "I enjoy solving problems." }
+      ]
+    }
+  }
+]

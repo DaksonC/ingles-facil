@@ -1,0 +1,14 @@
+[
+  { "level": "A1", "q": "I ___ a software engineer.", "options": ["am", "is", "are"], "answer": 0 },
+  { "level": "A1", "q": "She ___ from Mexico.", "options": ["are", "is", "am"], "answer": 1 },
+  { "level": "A1", "q": "___ you a developer?", "options": ["Is", "Do", "Are"], "answer": 2 },
+  { "level": "A1", "q": "He ___ Python every day.", "options": ["use", "uses", "using"], "answer": 1 },
+  { "level": "A2", "q": "It ___ work on Safari.", "options": ["don't", "isn't", "doesn't"], "answer": 2 },
+  { "level": "A2", "q": "Yesterday I ___ a critical bug.", "options": ["fix", "fixed", "fixing"], "answer": 1 },
+  { "level": "A2", "q": "Tomorrow we ___ deploy the new version.", "options": ["are going to", "going", "goes to"], "answer": 0 },
+  { "level": "A2", "q": "Postgres is ___ than SQLite for big projects.", "options": ["more good", "better", "best"], "answer": 1 },
+  { "level": "B1", "q": "I ___ with React for three years.", "options": ["work", "am working", "have worked"], "answer": 2 },
+  { "level": "B1", "q": "If the cache ___, we call the database.", "options": ["misses", "will miss", "missed"], "answer": 0 },
+  { "level": "B1", "q": "The request ___ by the gateway before it reaches the service.", "options": ["validates", "is validated", "validated"], "answer": 1 },
+  { "level": "B1", "q": "Could you take a look ___ my pull request?", "options": ["on", "in", "at"], "answer": 2 }
+]
